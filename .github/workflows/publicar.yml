@@ -1,9 +1,8 @@
 name: Publicador Automatico MEGAGYM
 
 on:
-  schedule:
-    - cron: '0 13 * * *'   # 8:00 AM hora Perú (UTC-5)
-    - cron: '0 1 * * *'    # 8:00 PM hora Perú (UTC-5)
+  # Reloj: Cloud Scheduler megagymDispatch (America/Lima).
+  # Sin cron de GitHub: evita ejecuciones tardías y duplicadas.
 
   # Permite ejecutar manualmente desde la interfaz de GitHub
   workflow_dispatch:
