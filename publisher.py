@@ -1,4 +1,4 @@
-﻿import os
+import os
 import io
 import base64
 import requests
@@ -441,7 +441,10 @@ def cargar_publicacion_programada():
             "fecha": fecha_objetivo,
             "hora": hora_objetivo,
             "tema": (fila.get("tema") or "").strip(),
-            "copy": (fila.get("copy") or "").strip(),
+            # copy sigue siendo fallback para calendarios anteriores.
+            "copy": (fila.get("facebook_copy") or fila.get("copy") or "").strip(),
+            "facebook_copy": (fila.get("facebook_copy") or fila.get("copy") or "").strip(),
+            "instagram_copy": (fila.get("instagram_copy") or fila.get("copy") or fila.get("facebook_copy") or "").strip(),
             "asset_archivo": asset_archivo,
             "asset_type": asset_type,
             "asset_url": asset_url,
@@ -450,7 +453,7 @@ def cargar_publicacion_programada():
             "facebook_estado": (fila.get("facebook_estado") or "pendiente").strip().lower(),
             "instagram_estado": (fila.get("instagram_estado") or "pendiente").strip().lower(),
         }
-        if not publicacion["copy"] or not asset_archivo:
+        if not publicacion["facebook_copy"] or not publicacion["instagram_copy"] or not asset_archivo:
             print(f"[Calendario] Publicacion aprobada incompleta para {fecha_objetivo} {hora_objetivo}: requiere copy y medio.")
             return {"skip": True, "fecha": fecha_objetivo, "hora": hora_objetivo, "estado": "incompleta"}
         print(f"[Calendario] Publicacion aprobada encontrada: {fecha_objetivo} {hora_objetivo}")
@@ -1257,7 +1260,6 @@ def main():
 
     fecha = publicacion["fecha"]
     hora = publicacion["hora"]
-    texto = publicacion["copy"]
     tema = publicacion["tema"]
     asset_type = publicacion["asset_type"]
     asset_url = publicacion["asset_url"]
@@ -1283,6 +1285,10 @@ def main():
             print("[Make] Esperando 3 segundos antes del siguiente canal...")
             time.sleep(3)
 
+        # Cada red recibe su versión editorial, nunca el resumen de WhatsApp.
+        texto = publicacion.get(f"{canal}_copy") or publicacion.get("copy", "")
+        if canal == "instagram":
+            texto = limitar_caption_instagram(texto)
         external_id = f"megagym:{fecha}:{hora}:{canal}"
         exitoso = send_to_make(
             webhook_url,
