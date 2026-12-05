@@ -1,12 +1,5 @@
 [
   {
-    "id": "foto_hombre_barra_pesada.png",
-    "nombre": "foto_hombre_barra_pesada.png",
-    "fecha": "2026-10-05",
-    "clave": "fotohombrebarrapesada",
-    "firma": "barra|pesada"
-  },
-  {
     "id": "flyer_gluteos.png",
     "nombre": "flyer_gluteos.png",
     "fecha": "2026-10-07",
@@ -341,5 +334,12 @@
     "fecha": "2026-12-04",
     "clave": "202612040800",
     "firma": "entrenamiento|personalizado"
+  },
+  {
+    "id": "calendario:2026-12-04_2000.png",
+    "nombre": "2026-12-04_2000.png",
+    "fecha": "2026-12-05",
+    "clave": "202612042000",
+    "firma": "creatina|puede|aportar"
   }
 ]
