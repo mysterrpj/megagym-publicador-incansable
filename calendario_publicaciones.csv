@@ -1,9 +1,9 @@
-fecha,hora,estado,tema,imagen_archivo,copy,facebook_estado,instagram_estado,whatsapp_estado,whatsapp_copy
-2026-11-08,08:00,publicada,Cierra la semana cuidando tu progreso,2026-11-08_0800.png,"🔥 Cierra tu semana con movimiento y constancia. Este domingo MEGAGYM atiende hasta las 12:00 m. Si hoy no llegaste, escríbenos y organiza desde ahora tus próximos entrenamientos. 📲",publicada,publicada,programada,
-2026-11-08,20:00,borrador,La constancia de mañana se decide esta noche,,💪 El domingo por la noche es ideal para dejar atrás las excusas y preparar una semana con intención. Hoy ya cerramos; escríbenos para organizar tus próximos entrenamientos con acompañamiento en MEGAGYM. 📲,pendiente,pendiente,pendiente,
-2026-11-16,08:00,publicada,Por qué el entrenamiento de fuerza es mejor que el cardio para perder grasa,2026-11-16_0800.png,"💪 Por qué el entrenamiento de fuerza es mejor que el cardio para perder grasa. En MEGAGYM te ayudamos a entrenar con técnica, constancia y un plan adaptado a tu objetivo. Escríbenos para conocer nuestro entrenamiento personalizado. 📲",publicada,publicada,programada,
-2026-11-16,20:00,borrador,Tres errores que arruinan tu sentadilla y cómo corregirlos,,🔥 Tres errores que arruinan tu sentadilla y cómo corregirlos. No entrenes sin rumbo: en MEGAGYM puedes avanzar con acompañamiento y seguimiento según tu meta. Escríbenos y agenda tu evaluación. 💬,pendiente,pendiente,pendiente,
-2026-12-04,08:00,publicada,Entrenamiento personalizado,2026-12-04_0800.jpg,💪 Entrenamiento personalizado con un plan adaptado a tu objetivo. Escríbenos y agenda tu evaluación en MEGAGYM.,publicada,publicada,programada,
+fecha,hora,estado,tema,imagen_archivo,copy,facebook_estado,instagram_estado,whatsapp_estado,whatsapp_copy,facebook_copy,instagram_copy
+2026-11-08,08:00,publicada,Cierra la semana cuidando tu progreso,2026-11-08_0800.png,"🔥 Cierra tu semana con movimiento y constancia. Este domingo MEGAGYM atiende hasta las 12:00 m. Si hoy no llegaste, escríbenos y organiza desde ahora tus próximos entrenamientos. 📲",publicada,publicada,programada,,,
+2026-11-08,20:00,borrador,La constancia de mañana se decide esta noche,,💪 El domingo por la noche es ideal para dejar atrás las excusas y preparar una semana con intención. Hoy ya cerramos; escríbenos para organizar tus próximos entrenamientos con acompañamiento en MEGAGYM. 📲,pendiente,pendiente,pendiente,,,
+2026-11-16,08:00,publicada,Por qué el entrenamiento de fuerza es mejor que el cardio para perder grasa,2026-11-16_0800.png,"💪 Por qué el entrenamiento de fuerza es mejor que el cardio para perder grasa. En MEGAGYM te ayudamos a entrenar con técnica, constancia y un plan adaptado a tu objetivo. Escríbenos para conocer nuestro entrenamiento personalizado. 📲",publicada,publicada,programada,,,
+2026-11-16,20:00,borrador,Tres errores que arruinan tu sentadilla y cómo corregirlos,,🔥 Tres errores que arruinan tu sentadilla y cómo corregirlos. No entrenes sin rumbo: en MEGAGYM puedes avanzar con acompañamiento y seguimiento según tu meta. Escríbenos y agenda tu evaluación. 💬,pendiente,pendiente,pendiente,,,
+2026-12-04,08:00,publicada,Entrenamiento personalizado,2026-12-04_0800.jpg,💪 Entrenamiento personalizado con un plan adaptado a tu objetivo. Escríbenos y agenda tu evaluación en MEGAGYM.,publicada,publicada,programada,,,
 2026-12-04,20:00,publicada,Creatina: qué puede aportar y qué no,2026-12-04_2000.png,"💪 Creatina: una ayuda, no un atajo
 
 La creatina participa en la disponibilidad de energía para esfuerzos breves e intensos, como algunas series de fuerza. Su suplementación puede ser útil en determinados objetivos deportivos, pero no reemplaza una rutina bien planificada.
@@ -12,4 +12,50 @@ Tampoco es un quemador de grasa ni compensa dormir poco o entrenar sin constanci
 
 💡 Si tienes una condición médica o dudas sobre su uso, consulta a un profesional de salud antes de suplementarte.
 
-#MEGAGYM #EducaciónNutricional #SuplementaciónResponsable",publicada,publicada,programada,"💪 La creatina puede apoyar esfuerzos breves e intensos, pero no es un quemador de grasa ni reemplaza entrenar y descansar. Evalúa si encaja en tu caso antes de usarla."
+#MEGAGYM #EducaciónNutricional #SuplementaciónResponsable",publicada,publicada,programada,"💪 La creatina puede apoyar esfuerzos breves e intensos, pero no es un quemador de grasa ni reemplaza entrenar y descansar. Evalúa si encaja en tu caso antes de usarla.",,
+2026-12-05,08:00,borrador,Movilidad: explorar un recorrido cómodo sin forzarlo,,"🌿 La movilidad no es una competencia por llegar más lejos. Explorar cómo te mueves puede ayudarte a preparar la sesión y reconocer qué necesitas consultar.
+
+Los recorridos disponibles varían entre personas y también pueden cambiar de un día a otro. Una secuencia suave, elegida según la actividad prevista, permite prestar atención a la comodidad sin buscar posiciones extremas. No hace falta copiar la amplitud que ves en una foto ni usar rebotes para alcanzar un punto.
+
+Distingue entre un esfuerzo tolerable y una molestia que te hace cambiar el movimiento. Si aparece dolor, detén la práctica y pide orientación; insistir no es una prueba de compromiso. Ante molestias persistentes, corresponde una valoración de salud.
+
+En MEGAGYM, preparar el cuerpo incluye observar sin compararse. La movilidad puede formar parte del calentamiento, pero no sustituye aprender la técnica específica del ejercicio ni garantiza que desaparezcan las molestias.
+
+#MEGAGYM",pendiente,pendiente,pendiente,"🌿 Practica movilidad con recorridos suaves y cómodos, sin compararte ni forzar posiciones extremas. Ante dolor, detente y pide orientación. La movilidad prepara, pero no reemplaza la técnica ni una valoración de salud.","🌿 La movilidad no es una competencia por llegar más lejos. Explorar cómo te mueves puede ayudarte a preparar la sesión y reconocer qué necesitas consultar.
+
+Los recorridos disponibles varían entre personas y también pueden cambiar de un día a otro. Una secuencia suave, elegida según la actividad prevista, permite prestar atención a la comodidad sin buscar posiciones extremas. No hace falta copiar la amplitud que ves en una foto ni usar rebotes para alcanzar un punto.
+
+Distingue entre un esfuerzo tolerable y una molestia que te hace cambiar el movimiento. Si aparece dolor, detén la práctica y pide orientación; insistir no es una prueba de compromiso. Ante molestias persistentes, corresponde una valoración de salud.
+
+En MEGAGYM, preparar el cuerpo incluye observar sin compararse. La movilidad puede formar parte del calentamiento, pero no sustituye aprender la técnica específica del ejercicio ni garantiza que desaparezcan las molestias.
+
+#MEGAGYM","🌿 Movilidad no es llegar más lejos que otra persona.
+
+Explora recorridos cómodos y suaves, relacionados con lo que vas a entrenar. No necesitas rebotes ni posiciones extremas para que la preparación tenga sentido.
+
+La amplitud puede variar entre personas y días. Si aparece dolor, detente y pide orientación; las molestias persistentes necesitan valoración de salud. Moverte con atención aporta referencias, pero no reemplaza la técnica del ejercicio.
+
+#MEGAGYM #Movilidad"
+2026-12-05,20:00,borrador,Constancia: retomar sin acumular deudas,,"🔄 Una interrupción no convierte toda tu rutina en un fracaso. La constancia también consiste en encontrar una forma razonable de volver cuando cambia la semana.
+
+Si faltaste, revisa qué pasó: horarios, descanso, traslados o una exigencia difícil de sostener. Esa información puede ayudar a ajustar el plan. Intentar reunir todas las sesiones pendientes en un solo día no es una obligación ni demuestra más compromiso.
+
+Al retomar, comparte cuánto duró la pausa y cómo te sientes. Puede ser necesario repasar movimientos o reducir la exigencia inicial, según tu situación. Si la interrupción estuvo relacionada con una lesión o enfermedad, sigue las indicaciones de los profesionales que te atienden.
+
+En MEGAGYM proponemos pensar en continuidad, no en castigos. Elegir el siguiente paso posible suele aportar una referencia más clara que esperar el lunes perfecto. Una rutina flexible deja espacio a la vida real sin prometer que cada regreso será igual.
+
+#MEGAGYM",pendiente,pendiente,pendiente,"🔄 Retomar no es compensar todas las sesiones pendientes. Revisa tiempos y exigencia, comparte cómo te sientes y elige un siguiente paso realista. Si hubo lesión o enfermedad, sigue las indicaciones de salud para volver.","🔄 Una interrupción no convierte toda tu rutina en un fracaso. La constancia también consiste en encontrar una forma razonable de volver cuando cambia la semana.
+
+Si faltaste, revisa qué pasó: horarios, descanso, traslados o una exigencia difícil de sostener. Esa información puede ayudar a ajustar el plan. Intentar reunir todas las sesiones pendientes en un solo día no es una obligación ni demuestra más compromiso.
+
+Al retomar, comparte cuánto duró la pausa y cómo te sientes. Puede ser necesario repasar movimientos o reducir la exigencia inicial, según tu situación. Si la interrupción estuvo relacionada con una lesión o enfermedad, sigue las indicaciones de los profesionales que te atienden.
+
+En MEGAGYM proponemos pensar en continuidad, no en castigos. Elegir el siguiente paso posible suele aportar una referencia más clara que esperar el lunes perfecto. Una rutina flexible deja espacio a la vida real sin prometer que cada regreso será igual.
+
+#MEGAGYM","🔄 Volver no es pagar una deuda con el gimnasio.
+
+Si tu semana se interrumpió, observa qué necesitas reorganizar: tiempos, descanso o exigencia. No hace falta acumular las sesiones que faltaron ni esperar a tener un calendario perfecto.
+
+Comenta cuánto duró la pausa y cómo te sientes antes de retomar. Si hubo lesión o enfermedad, sigue las indicaciones de salud. La continuidad también se construye con ajustes y con un siguiente paso que realmente puedas sostener.
+
+#MEGAGYM #Constancia"
