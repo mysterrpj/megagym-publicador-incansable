@@ -1,12 +1,5 @@
 [
   {
-    "id": "flyer_gluteos.png",
-    "nombre": "flyer_gluteos.png",
-    "fecha": "2026-10-07",
-    "clave": "flyergluteos",
-    "firma": "flyer|gluteos"
-  },
-  {
     "id": "flyer_personalizado_1.jpg",
     "nombre": "flyer_personalizado_1.jpg",
     "fecha": "2026-10-09",
@@ -355,5 +348,12 @@
     "fecha": "2026-12-06",
     "clave": "202612052000",
     "firma": "constancia|retomar|acumular|deudas"
+  },
+  {
+    "id": "calendario:2026-12-07_0800.png",
+    "nombre": "2026-12-07_0800.png",
+    "fecha": "2026-12-07",
+    "clave": "202612070800",
+    "firma": "tecnica|preparar|maquina|antes|serie"
   }
 ]
