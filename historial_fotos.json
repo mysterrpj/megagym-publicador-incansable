@@ -355,5 +355,12 @@
     "fecha": "2026-12-07",
     "clave": "202612070800",
     "firma": "tecnica|preparar|maquina|antes|serie"
+  },
+  {
+    "id": "calendario:2026-12-07_2000.png",
+    "nombre": "2026-12-07_2000.png",
+    "fecha": "2026-12-08",
+    "clave": "202612072000",
+    "firma": "suplementos|preguntas|antes|anadir|producto"
   }
 ]
