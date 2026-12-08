@@ -362,5 +362,12 @@
     "fecha": "2026-12-08",
     "clave": "202612072000",
     "firma": "suplementos|preguntas|antes|anadir|producto"
+  },
+  {
+    "id": "calendario:2026-12-08_0800.png",
+    "nombre": "2026-12-08_0800.png",
+    "fecha": "2026-12-08",
+    "clave": "202612080800",
+    "firma": "rutinas|intencion|cada|sesion"
   }
 ]
