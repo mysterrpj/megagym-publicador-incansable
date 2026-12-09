@@ -1,12 +1,5 @@
 [
   {
-    "id": "flyer_personalizado_1.jpg",
-    "nombre": "flyer_personalizado_1.jpg",
-    "fecha": "2026-10-09",
-    "clave": "flyerpersonalizado1",
-    "firma": "flyer|personalizado"
-  },
-  {
     "id": "foto_mujer_estiramiento.png",
     "nombre": "foto_mujer_estiramiento.png",
     "fecha": "2026-10-11",
@@ -369,5 +362,12 @@
     "fecha": "2026-12-08",
     "clave": "202612080800",
     "firma": "rutinas|intencion|cada|sesion"
+  },
+  {
+    "id": "calendario:2026-12-08_2000.png",
+    "nombre": "2026-12-08_2000.png",
+    "fecha": "2026-12-09",
+    "clave": "202612082000",
+    "firma": "descanso|preparar|transicion|hacia|sueno"
   }
 ]
