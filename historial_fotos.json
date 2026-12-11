@@ -1,12 +1,5 @@
 [
   {
-    "id": "foto_mujer_estiramiento.png",
-    "nombre": "foto_mujer_estiramiento.png",
-    "fecha": "2026-10-11",
-    "clave": "fotomujerestiramiento",
-    "firma": "estiramiento"
-  },
-  {
     "id": "estiramiento_cuadriceps_limpio.png",
     "nombre": "estiramiento_cuadriceps_limpio.png",
     "fecha": "2026-10-13",
@@ -376,5 +369,12 @@
     "fecha": "2026-12-10",
     "clave": "202612100800",
     "firma": "ejercicios|elegir|variante|puedas|controlar"
+  },
+  {
+    "id": "calendario:2026-12-10_2000.png",
+    "nombre": "2026-12-10_2000.png",
+    "fecha": "2026-12-11",
+    "clave": "202612102000",
+    "firma": "motivacion|metas|dependan|compararte"
   }
 ]
