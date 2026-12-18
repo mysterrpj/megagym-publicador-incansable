@@ -1,19 +1,5 @@
 [
   {
-    "id": "1EQaAY3hYr60Na-UG_jCUJuKrQGbDam24",
-    "nombre": "file_000000004d2071f595b29ad9af0e4680.png",
-    "fecha": "2026-10-18",
-    "clave": "file000000004d2071f595b29ad9af0e4680",
-    "firma": "entrenando|fuerza|poleas|sudor|fuerza|sudorosa|concentrada|realiza|ejercicio|fuerza"
-  },
-  {
-    "id": "128k7sQJLFNu8rA_0PezbFf2E2dygYtCc",
-    "nombre": "file_000000006e4c720ebd2615da24ab7e51.png",
-    "fecha": "2026-10-18",
-    "clave": "file000000006e4c720ebd2615da24ab7e51",
-    "firma": "transformacion|antes|despues|anos|transformacion|flyer|transformacion|fisica|antes|despues"
-  },
-  {
     "id": "1y5vkLbeWV6esVWPnXrd6Ot61FT2Ju2gL",
     "nombre": "file_00000000298871f596e37ca867546d7a.png",
     "fecha": "2026-10-19",
@@ -341,5 +327,12 @@
     "fecha": "2026-12-17",
     "clave": "202612170800",
     "firma": "como|recuperarte|rapido|entre|sesiones|entrenamiento"
+  },
+  {
+    "id": "calendario:2026-12-17_2000.png",
+    "nombre": "2026-12-17_2000.png",
+    "fecha": "2026-12-18",
+    "clave": "202612172000",
+    "firma": "curl|biceps|balancearte|roba|resultados"
   }
 ]
