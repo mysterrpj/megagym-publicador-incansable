@@ -259,13 +259,6 @@
     "firma": "constancia|retomar|acumular|deudas"
   },
   {
-    "id": "calendario:2026-12-08_0800.png",
-    "nombre": "2026-12-08_0800.png",
-    "fecha": "2026-12-08",
-    "clave": "202612080800",
-    "firma": "rutinas|intencion|cada|sesion"
-  },
-  {
     "id": "calendario:2026-12-08_2000.png",
     "nombre": "2026-12-08_2000.png",
     "fecha": "2026-12-09",
@@ -327,5 +320,12 @@
     "fecha": "2026-12-20",
     "clave": "202612192000",
     "firma": "suplementos|preguntas|antes|anadir|producto"
+  },
+  {
+    "id": "calendario:2026-12-20_0800.png",
+    "nombre": "2026-12-20_0800.png",
+    "fecha": "2026-12-20",
+    "clave": "202612200800",
+    "firma": "rutinas|intencion|cada|sesion"
   }
 ]
