@@ -1,12 +1,5 @@
 [
   {
-    "id": "entrenamiento_mujer_mancuerna.png",
-    "nombre": "entrenamiento_mujer_mancuerna.png",
-    "fecha": "2026-10-22",
-    "clave": "entrenamientomujermancuerna",
-    "firma": "entrenamiento|mancuerna"
-  },
-  {
     "id": "flyer_estiramiento.png",
     "nombre": "flyer_estiramiento.png",
     "fecha": "2026-10-23",
@@ -334,5 +327,12 @@
     "fecha": "2026-12-21",
     "clave": "202612210800",
     "firma": "cardio|esfuerzo|puedas|reconocer"
+  },
+  {
+    "id": "calendario:2026-12-21_2000.png",
+    "nombre": "2026-12-21_2000.png",
+    "fecha": "2026-12-22",
+    "clave": "202612212000",
+    "firma": "recuperacion|escuchar|tendencias|solo"
   }
 ]
