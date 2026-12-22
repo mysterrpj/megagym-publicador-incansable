@@ -252,13 +252,6 @@
     "firma": "constancia|retomar|acumular|deudas"
   },
   {
-    "id": "calendario:2026-12-10_0800.png",
-    "nombre": "2026-12-10_0800.png",
-    "fecha": "2026-12-10",
-    "clave": "202612100800",
-    "firma": "ejercicios|elegir|variante|puedas|controlar"
-  },
-  {
     "id": "calendario:2026-12-10_2000.png",
     "nombre": "2026-12-10_2000.png",
     "fecha": "2026-12-11",
@@ -334,5 +327,12 @@
     "fecha": "2026-12-22",
     "clave": "202612212000",
     "firma": "recuperacion|escuchar|tendencias|solo"
+  },
+  {
+    "id": "calendario:2026-12-22_0800.jpg",
+    "nombre": "2026-12-22_0800.jpg",
+    "fecha": "2026-12-22",
+    "clave": "202612220800",
+    "firma": "ejercicios|elegir|variante|puedas|controlar"
   }
 ]
