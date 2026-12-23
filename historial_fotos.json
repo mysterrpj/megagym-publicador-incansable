@@ -1,19 +1,5 @@
 [
   {
-    "id": "flyer_estiramiento.png",
-    "nombre": "flyer_estiramiento.png",
-    "fecha": "2026-10-23",
-    "clave": "flyerestiramiento",
-    "firma": "flyer|estiramiento"
-  },
-  {
-    "id": "entrenamiento_hombre_barra_v2.png",
-    "nombre": "entrenamiento_hombre_barra_v2.png",
-    "fecha": "2026-10-23",
-    "clave": "entrenamientohombrebarrav2",
-    "firma": "entrenamiento|barra"
-  },
-  {
     "id": "1m4yxkBs6IYYJ3KM8RZ6bX7yZfeDnGas2",
     "nombre": "ChatGPT Image 22 abr 2026, 22_12_38.png",
     "fecha": "2026-10-24",
@@ -252,13 +238,6 @@
     "firma": "constancia|retomar|acumular|deudas"
   },
   {
-    "id": "calendario:2026-12-10_2000.png",
-    "nombre": "2026-12-10_2000.png",
-    "fecha": "2026-12-11",
-    "clave": "202612102000",
-    "firma": "motivacion|metas|dependan|compararte"
-  },
-  {
     "id": "calendario:2026-12-17_0800.png",
     "nombre": "2026-12-17_0800.png",
     "fecha": "2026-12-17",
@@ -334,5 +313,12 @@
     "fecha": "2026-12-22",
     "clave": "202612220800",
     "firma": "ejercicios|elegir|variante|puedas|controlar"
+  },
+  {
+    "id": "calendario:2026-12-22_2000.png",
+    "nombre": "2026-12-22_2000.png",
+    "fecha": "2026-12-23",
+    "clave": "202612222000",
+    "firma": "motivacion|metas|dependan|compararte"
   }
 ]
