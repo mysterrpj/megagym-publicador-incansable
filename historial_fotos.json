@@ -1,19 +1,5 @@
 [
   {
-    "id": "1m4yxkBs6IYYJ3KM8RZ6bX7yZfeDnGas2",
-    "nombre": "ChatGPT Image 22 abr 2026, 22_12_38.png",
-    "fecha": "2026-10-24",
-    "clave": "chatgptimage22abr2026221238",
-    "firma": "banco|bebida|promocion|promocion|flyer|sudorosa|roja|sentada|banco|bebida"
-  },
-  {
-    "id": "1Yc7uq2O0H8HCOlI-7RHhF_GFRutIja7X",
-    "nombre": "file_000000009270720e90474ab8c37f68c5.png",
-    "fecha": "2026-10-24",
-    "clave": "file000000009270720e90474ab8c37f68c5",
-    "firma": "sudorosa|descansando|entrenamiento|visiblemente|sudorosa|gorra|color|burdeos|descansa|sentada"
-  },
-  {
     "id": "1JYeAJL91hqM9sYWYgMmWcKWokdWYyp-R",
     "nombre": "ChatGPT Image 21 abr 2026, 18_59_39.png",
     "fecha": "2026-10-25",
@@ -224,13 +210,6 @@
     "firma": "creatina|puede|aportar"
   },
   {
-    "id": "calendario:2026-12-05_2000.png",
-    "nombre": "2026-12-05_2000.png",
-    "fecha": "2026-12-06",
-    "clave": "202612052000",
-    "firma": "constancia|retomar|acumular|deudas"
-  },
-  {
     "id": "calendario:2026-12-17_0800.png",
     "nombre": "2026-12-17_0800.png",
     "fecha": "2026-12-17",
@@ -320,5 +299,12 @@
     "fecha": "2026-12-23",
     "clave": "202612230800",
     "firma": "movilidad|explorar|recorrido|comodo|forzarlo"
+  },
+  {
+    "id": "calendario:2026-12-23_2000.png",
+    "nombre": "2026-12-23_2000.png",
+    "fecha": "2026-12-24",
+    "clave": "202612232000",
+    "firma": "constancia|retomar|acumular|deudas"
   }
 ]
