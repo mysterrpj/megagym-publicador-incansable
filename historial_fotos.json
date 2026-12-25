@@ -1,19 +1,5 @@
 [
   {
-    "id": "1JYeAJL91hqM9sYWYgMmWcKWokdWYyp-R",
-    "nombre": "ChatGPT Image 21 abr 2026, 18_59_39.png",
-    "fecha": "2026-10-25",
-    "clave": "chatgptimage21abr2026185939",
-    "firma": "sudando|posando|transformacion|visiblemente|sudado|camiseta|posa|mostrando|fisico|manos"
-  },
-  {
-    "id": "1dvOreRIjS5jk_wfYEemFMcoZkqGJFfbS",
-    "nombre": "file_000000003c3c720ebe6bcd30e239e75a.png",
-    "fecha": "2026-10-25",
-    "clave": "file000000003c3c720ebe6bcd30e239e75a",
-    "firma": "selfie|resultados|reales|promocion|flyer|toma|selfie|banco|pesas|destacando"
-  },
-  {
     "id": "1SQJ8dGrNnnEpBlOJ3CIff-dJvEG6J0bJ",
     "nombre": "file_00000000fed071f5a922b4de72830ef1.png",
     "fecha": "2026-10-26",
@@ -313,5 +299,12 @@
     "fecha": "2026-12-24",
     "clave": "202612240800",
     "firma": "deberias|cambiar|rutina|cada|semanas"
+  },
+  {
+    "id": "calendario:2026-12-24_2000.png",
+    "nombre": "2026-12-24_2000.png",
+    "fecha": "2026-12-25",
+    "clave": "202612242000",
+    "firma": "como|reducir|dolor|muscular|despues|entrenar|fuerte"
   }
 ]
