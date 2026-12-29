@@ -1,33 +1,5 @@
 [
   {
-    "id": "1b7iI3vz6vOc-IGnQvOAQlQxhJA6POWSr",
-    "nombre": "file_00000000bedc71f5967307b616c7232f.png",
-    "fecha": "2026-10-28",
-    "clave": "file00000000bedc71f5967307b616c7232f",
-    "firma": "musculoso|levanta|pesas|fuerza|musculoso|sudoroso|bigote|levanta|barra|pesas"
-  },
-  {
-    "id": "1opq3tL3rmmX00qfSjWXVDrByAlOxYj7G",
-    "nombre": "file_00000000c620820eb86e478549192a65.png",
-    "fecha": "2026-10-28",
-    "clave": "file00000000c620820eb86e478549192a65",
-    "firma": "entrena|mancuernas|entrenamiento|oscura|realiza|ejercicio|mancuernas|elevado|banco|file"
-  },
-  {
-    "id": "109vEC35rMWPDiMRzTr0KM53CLxtTo5CN",
-    "nombre": "file_00000000b890720e9408b0d45c7ab535.png",
-    "fecha": "2026-10-29",
-    "clave": "file00000000b890720e9408b0d45c7ab535",
-    "firma": "descansando|guantes|nike|recuperacion|latina|sudorosa|descansa|banco|guantes|nike"
-  },
-  {
-    "id": "1JDwrUEFBtDvQHLRYV4yNnFB1t8gVhQ_c",
-    "nombre": "file_00000000294c71f5b9c0a68ea443b218.png",
-    "fecha": "2026-10-29",
-    "clave": "file00000000294c71f5b9c0a68ea443b218",
-    "firma": "peso|muerto|mancuernas|fuerza|realiza|peso|muerto|rumano|mancuernas|rodeada"
-  },
-  {
     "id": "1MEQL52EnkDPNQgnwJBye8kMrejLbWJ4n",
     "nombre": "file_000000003e0071f59a4b69ceb7ad7f94.png",
     "fecha": "2026-10-30",
@@ -252,13 +224,6 @@
     "firma": "motivacion|metas|dependan|compararte"
   },
   {
-    "id": "calendario:2026-12-23_0800.png",
-    "nombre": "2026-12-23_0800.png",
-    "fecha": "2026-12-23",
-    "clave": "202612230800",
-    "firma": "movilidad|explorar|recorrido|comodo|forzarlo"
-  },
-  {
     "id": "calendario:2026-12-23_2000.png",
     "nombre": "2026-12-23_2000.png",
     "fecha": "2026-12-24",
@@ -299,5 +264,12 @@
     "fecha": "2026-12-27",
     "clave": "202612262000",
     "firma": "entrenar|datos|como|saber|toca|pesado|toca|bajar|intensidad"
+  },
+  {
+    "id": "calendario:2026-12-29_0800.png",
+    "nombre": "2026-12-29_0800.png",
+    "fecha": "2026-12-29",
+    "clave": "202612290800",
+    "firma": "movilidad|explorar|recorrido|comodo|forzarlo"
   }
 ]
