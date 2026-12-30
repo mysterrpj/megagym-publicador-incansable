@@ -140,13 +140,6 @@
     "firma": "curl|biceps|balancearte|roba|resultados"
   },
   {
-    "id": "calendario:2026-12-18_0800.png",
-    "nombre": "2026-12-18_0800.png",
-    "fecha": "2026-12-18",
-    "clave": "202612180800",
-    "firma": "fuerza|reconocer|avances|perseguir|maximos"
-  },
-  {
     "id": "calendario:2026-12-18_2000.png",
     "nombre": "2026-12-18_2000.png",
     "fecha": "2026-12-19",
@@ -257,5 +250,12 @@
     "fecha": "2026-12-30",
     "clave": "202612292000",
     "firma": "constancia|retomar|acumular|deudas"
+  },
+  {
+    "id": "calendario:2026-12-30_0800.png",
+    "nombre": "2026-12-30_0800.png",
+    "fecha": "2026-12-30",
+    "clave": "202612300800",
+    "firma": "fuerza|reconocer|avances|perseguir|maximos"
   }
 ]
