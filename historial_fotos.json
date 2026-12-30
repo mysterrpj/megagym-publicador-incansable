@@ -1,19 +1,5 @@
 [
   {
-    "id": "1MEQL52EnkDPNQgnwJBye8kMrejLbWJ4n",
-    "nombre": "file_000000003e0071f59a4b69ceb7ad7f94.png",
-    "fecha": "2026-10-30",
-    "clave": "file000000003e0071f59a4b69ceb7ad7f94",
-    "firma": "entrena|hack|squat|fuerza|realiza|sentadillas|maquina|hack|squat|amarilla"
-  },
-  {
-    "id": "1k72QtqywuJgL0wx_pznp7cCGPtGDBhYF",
-    "nombre": "file_00000000236871f58e2a68166e52d64a.png",
-    "fecha": "2026-10-30",
-    "clave": "file00000000236871f58e2a68166e52d64a",
-    "firma": "ejercicio|mancuernas|rustico|fuerza|realiza|ejercicio|fuerza|mancuernas|aspecto|rustico"
-  },
-  {
     "id": "1DvPgAkhAG46jaTcFDc3HiHQnluITS11z",
     "nombre": "file_00000000e96071f592808f6ef00c9061.png",
     "fecha": "2026-10-31",
@@ -224,13 +210,6 @@
     "firma": "motivacion|metas|dependan|compararte"
   },
   {
-    "id": "calendario:2026-12-23_2000.png",
-    "nombre": "2026-12-23_2000.png",
-    "fecha": "2026-12-24",
-    "clave": "202612232000",
-    "firma": "constancia|retomar|acumular|deudas"
-  },
-  {
     "id": "calendario:2026-12-24_0800.png",
     "nombre": "2026-12-24_0800.png",
     "fecha": "2026-12-24",
@@ -271,5 +250,12 @@
     "fecha": "2026-12-29",
     "clave": "202612290800",
     "firma": "movilidad|explorar|recorrido|comodo|forzarlo"
+  },
+  {
+    "id": "calendario:2026-12-29_2000.png",
+    "nombre": "2026-12-29_2000.png",
+    "fecha": "2026-12-30",
+    "clave": "202612292000",
+    "firma": "constancia|retomar|acumular|deudas"
   }
 ]
