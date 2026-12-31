@@ -1,19 +1,5 @@
 [
   {
-    "id": "1DvPgAkhAG46jaTcFDc3HiHQnluITS11z",
-    "nombre": "file_00000000e96071f592808f6ef00c9061.png",
-    "fecha": "2026-10-31",
-    "clave": "file00000000e96071f592808f6ef00c9061",
-    "firma": "recuperacion|sudorosa|recuperacion|camiseta|roja|rostro|sudoroso|recupera|reflexiona|tras"
-  },
-  {
-    "id": "1Za_To6zvrg047ivNVmcADggUmyUifNf3",
-    "nombre": "file_000000005998720ebf1114b16d482560.png",
-    "fecha": "2026-10-31",
-    "clave": "file000000005998720ebf1114b16d482560",
-    "firma": "entrenando|fuerza|fuerza|muscular|realiza|ejercicio|remo|mancuerna|banco|luciendo"
-  },
-  {
     "id": "1PQGMtwH_d5ozrkBXwMg_nL48ekpgTdkc",
     "nombre": "file_0000000099dc720ebd2a29250bdd8f00.png",
     "fecha": "2026-11-01",
@@ -140,13 +126,6 @@
     "firma": "curl|biceps|balancearte|roba|resultados"
   },
   {
-    "id": "calendario:2026-12-18_2000.png",
-    "nombre": "2026-12-18_2000.png",
-    "fecha": "2026-12-19",
-    "clave": "202612182000",
-    "firma": "nutricion|mirar|conjunto|comidas"
-  },
-  {
     "id": "calendario:2026-12-19_0800.jpg",
     "nombre": "2026-12-19_0800.jpg",
     "fecha": "2026-12-19",
@@ -257,5 +236,12 @@
     "fecha": "2026-12-30",
     "clave": "202612300800",
     "firma": "fuerza|reconocer|avances|perseguir|maximos"
+  },
+  {
+    "id": "calendario:2026-12-30_2000.png",
+    "nombre": "2026-12-30_2000.png",
+    "fecha": "2026-12-31",
+    "clave": "202612302000",
+    "firma": "nutricion|mirar|conjunto|comidas"
   }
 ]
